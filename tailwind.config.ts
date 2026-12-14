@@ -10,9 +10,11 @@ const config: Config = {
         line: "#26324C",
         strong: "#F1F4FA",
         muted: "#8692AB",
+        accent: "#7FA6FF",
       },
       fontFamily: {
         sans: ["var(--font-sans)"],
+        mono: ["var(--font-mono)"],
       },
     },
   },

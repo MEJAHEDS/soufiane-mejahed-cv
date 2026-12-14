@@ -4,6 +4,7 @@
 
 :root {
   --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   font-family: var(--font-sans);
   color-scheme: dark;
 }
@@ -29,4 +30,29 @@ a:focus-visible {
   outline: 2px solid #7FA6FF;
   outline-offset: 3px;
   border-radius: 3px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* animated data flow in the diagrams */
+.flow {
+  stroke-dasharray: 6 14;
+  animation: flow 1.6s linear infinite;
+}
+
+@keyframes flow {
+  to {
+    stroke-dashoffset: -40;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flow {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
 }
